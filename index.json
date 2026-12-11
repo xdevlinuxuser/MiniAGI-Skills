@@ -1,0 +1,583 @@
+{
+  "version": 1,
+  "skills": [
+    {
+      "name": "Backup Home And Verify",
+      "slug": "backup-home-verify",
+      "description": "Create a home-directory backup, record a manifest, and verify it can be read back.",
+      "author": "xdevlinuxuser",
+      "tags": [
+        "backup",
+        "rsync",
+        "verification"
+      ],
+      "version": 1,
+      "dir": "skills/backup-home-verify",
+      "files": [
+        "SKILL.md"
+      ]
+    },
+    {
+      "name": "Cargo Workspace Layout",
+      "slug": "cargo-workspace-layout",
+      "description": "Split a growing Rust project into a workspace only when there is a clear boundary.",
+      "author": "xdevlinuxuser",
+      "tags": [
+        "rust",
+        "cargo",
+        "architecture"
+      ],
+      "version": 1,
+      "dir": "skills/cargo-workspace-layout",
+      "files": [
+        "SKILL.md"
+      ]
+    },
+    {
+      "name": "Cron To systemd Timer",
+      "slug": "cron-to-systemd-timer",
+      "description": "Convert a cron schedule into a systemd service and timer with logs and verification.",
+      "author": "xdevlinuxuser",
+      "tags": [
+        "linux",
+        "systemd",
+        "scheduling"
+      ],
+      "version": 1,
+      "dir": "skills/cron-to-systemd-timer",
+      "files": [
+        "SKILL.md"
+      ]
+    },
+    {
+      "name": "CSV Data Cleanup",
+      "slug": "csv-data-cleanup",
+      "description": "Profile, normalize, and validate a CSV without destroying the original.",
+      "author": "xdevlinuxuser",
+      "tags": [
+        "data",
+        "csv",
+        "cleaning"
+      ],
+      "version": 1,
+      "dir": "skills/csv-data-cleanup",
+      "files": [
+        "SKILL.md"
+      ]
+    },
+    {
+      "name": "Custom Tool Authoring",
+      "slug": "custom-tool-authoring",
+      "description": "Create a persistent MiniAGI custom tool with a JSON Schema and a safe shell command.",
+      "author": "xdevlinuxuser",
+      "tags": [
+        "tools",
+        "meta",
+        "automation"
+      ],
+      "version": 1,
+      "dir": "skills/custom-tool-authoring",
+      "files": [
+        "SKILL.md"
+      ]
+    },
+    {
+      "name": "Desktop Automation Safety",
+      "slug": "desktop-automation-safe",
+      "description": "Inspect the screen before acting, prefer reversible inputs, and verify desktop automation.",
+      "author": "xdevlinuxuser",
+      "tags": [
+        "desktop",
+        "automation",
+        "safety"
+      ],
+      "version": 1,
+      "dir": "skills/desktop-automation-safe",
+      "files": [
+        "SKILL.md"
+      ]
+    },
+    {
+      "name": "Disk Space Recovery",
+      "slug": "disk-space-recovery",
+      "description": "Find what is consuming disk space and reclaim it safely with explicit approval for deletions.",
+      "author": "xdevlinuxuser",
+      "tags": [
+        "linux",
+        "disk",
+        "cleanup"
+      ],
+      "version": 1,
+      "dir": "skills/disk-space-recovery",
+      "files": [
+        "SKILL.md"
+      ]
+    },
+    {
+      "name": "Docker Compose Service",
+      "slug": "docker-compose-service",
+      "description": "Bring up a Compose stack with health checks, logs, and safe volume handling.",
+      "author": "xdevlinuxuser",
+      "tags": [
+        "docker",
+        "compose",
+        "services"
+      ],
+      "version": 1,
+      "dir": "skills/docker-compose-service",
+      "files": [
+        "SKILL.md"
+      ]
+    },
+    {
+      "name": "Git Merge Conflict",
+      "slug": "git-merge-conflict",
+      "description": "Resolve a merge or rebase conflict by understanding both sides and verifying the result.",
+      "author": "xdevlinuxuser",
+      "tags": [
+        "git",
+        "merge",
+        "debugging"
+      ],
+      "version": 1,
+      "dir": "skills/git-merge-conflict",
+      "files": [
+        "SKILL.md"
+      ]
+    },
+    {
+      "name": "Git Repository Hygiene",
+      "slug": "git-repo-hygiene",
+      "description": "Inspect branches, uncommitted work, ignored files, and recent history without destroying anything.",
+      "author": "xdevlinuxuser",
+      "tags": [
+        "git",
+        "maintenance"
+      ],
+      "version": 1,
+      "dir": "skills/git-repo-hygiene",
+      "files": [
+        "SKILL.md"
+      ]
+    },
+    {
+      "name": "GitHub Issue Triage",
+      "slug": "github-issue-triage",
+      "description": "Read, reproduce, label, and respond to GitHub issues with evidence.",
+      "author": "xdevlinuxuser",
+      "tags": [
+        "github",
+        "issues",
+        "triage"
+      ],
+      "version": 1,
+      "dir": "skills/github-issue-triage",
+      "files": [
+        "SKILL.md"
+      ]
+    },
+    {
+      "name": "GitHub Pull Request Review",
+      "slug": "github-pr-review",
+      "description": "Review a pull request for correctness, tests, security, and unintended changes.",
+      "author": "xdevlinuxuser",
+      "tags": [
+        "github",
+        "review",
+        "code-quality"
+      ],
+      "version": 1,
+      "dir": "skills/github-pr-review",
+      "files": [
+        "SKILL.md"
+      ]
+    },
+    {
+      "name": "GitHub Release Notes",
+      "slug": "github-release-notes",
+      "description": "Write accurate release notes from commits and pull requests, grouped by impact.",
+      "author": "xdevlinuxuser",
+      "tags": [
+        "github",
+        "release",
+        "writing"
+      ],
+      "version": 1,
+      "dir": "skills/github-release-notes",
+      "files": [
+        "SKILL.md"
+      ]
+    },
+    {
+      "name": "HTTP Endpoint Check",
+      "slug": "http-endpoint-check",
+      "description": "Check an HTTP endpoint's status, TLS, redirects, and latency without leaking credentials.",
+      "author": "xdevlinuxuser",
+      "tags": [
+        "http",
+        "monitoring",
+        "tls"
+      ],
+      "version": 1,
+      "dir": "skills/http-endpoint-check",
+      "files": [
+        "SKILL.md"
+      ]
+    },
+    {
+      "name": "Incident Postmortem",
+      "slug": "incident-postmortem",
+      "description": "Write a blameless timeline, impact statement, root cause, and owned follow-ups.",
+      "author": "xdevlinuxuser",
+      "tags": [
+        "incident",
+        "writing",
+        "operations"
+      ],
+      "version": 1,
+      "dir": "skills/incident-postmortem",
+      "files": [
+        "SKILL.md"
+      ]
+    },
+    {
+      "name": "Iterative Debugging",
+      "slug": "iterative-debugging",
+      "description": "Debug systematically: reproduce, minimize, hypothesize, instrument, change one thing, verify.",
+      "author": "xdevlinuxuser",
+      "tags": [
+        "debugging",
+        "methodology"
+      ],
+      "version": 1,
+      "dir": "skills/iterative-debugging",
+      "files": [
+        "SKILL.md"
+      ]
+    },
+    {
+      "name": "JSON API Debug",
+      "slug": "json-api-debug",
+      "description": "Call a JSON API, capture status and headers, inspect the body, and report the failure layer.",
+      "author": "xdevlinuxuser",
+      "tags": [
+        "api",
+        "json",
+        "http",
+        "debugging"
+      ],
+      "version": 1,
+      "dir": "skills/json-api-debug",
+      "files": [
+        "SKILL.md"
+      ]
+    },
+    {
+      "name": "Linux Host Profile",
+      "slug": "linux-host-profile",
+      "description": "Build an honest snapshot of a Linux machine: OS, hardware, storage, services, network, and tools.",
+      "author": "xdevlinuxuser",
+      "tags": [
+        "linux",
+        "diagnostics",
+        "inventory"
+      ],
+      "version": 1,
+      "dir": "skills/linux-host-profile",
+      "files": [
+        "SKILL.md"
+      ]
+    },
+    {
+      "name": "Linux Incident Triage",
+      "slug": "linux-incident-triage",
+      "description": "Diagnose a Linux incident in order: symptoms, evidence, recent changes, then mitigation.",
+      "author": "xdevlinuxuser",
+      "tags": [
+        "linux",
+        "incident",
+        "systemd",
+        "logs"
+      ],
+      "version": 1,
+      "dir": "skills/linux-incident-triage",
+      "files": [
+        "SKILL.md"
+      ]
+    },
+    {
+      "name": "Local AI Model Setup",
+      "slug": "local-ai-model-setup",
+      "description": "Run a local model with Ollama and connect MiniAGI to it.",
+      "author": "xdevlinuxuser",
+      "tags": [
+        "ai",
+        "ollama",
+        "local",
+        "setup"
+      ],
+      "version": 1,
+      "dir": "skills/local-ai-model-setup",
+      "files": [
+        "SKILL.md"
+      ]
+    },
+    {
+      "name": "Log Forensics",
+      "slug": "log-forensics",
+      "description": "Narrow a large log to a time window and correlate errors before drawing conclusions.",
+      "author": "xdevlinuxuser",
+      "tags": [
+        "logs",
+        "debugging",
+        "incident"
+      ],
+      "version": 1,
+      "dir": "skills/log-forensics",
+      "files": [
+        "SKILL.md"
+      ]
+    },
+    {
+      "name": "Network Connectivity Triage",
+      "slug": "network-connectivity-triage",
+      "description": "Separate DNS, routing, firewall, and application failures instead of guessing.",
+      "author": "xdevlinuxuser",
+      "tags": [
+        "network",
+        "dns",
+        "linux"
+      ],
+      "version": 1,
+      "dir": "skills/network-connectivity-triage",
+      "files": [
+        "SKILL.md"
+      ]
+    },
+    {
+      "name": "Node Project Bootstrap",
+      "slug": "node-project-bootstrap",
+      "description": "Create a Node project with a lockfile, scripts, tests, and a reproducible install.",
+      "author": "xdevlinuxuser",
+      "tags": [
+        "node",
+        "javascript",
+        "testing"
+      ],
+      "version": 1,
+      "dir": "skills/node-project-bootstrap",
+      "files": [
+        "SKILL.md"
+      ]
+    },
+    {
+      "name": "Postgres Backup And Restore",
+      "slug": "postgres-backup-restore",
+      "description": "Back up and restore PostgreSQL with custom-format dumps and verification.",
+      "author": "xdevlinuxuser",
+      "tags": [
+        "postgres",
+        "database",
+        "backup"
+      ],
+      "version": 1,
+      "dir": "skills/postgres-backup-restore",
+      "files": [
+        "SKILL.md"
+      ]
+    },
+    {
+      "name": "Python Virtualenv Project",
+      "slug": "python-venv-project",
+      "description": "Create an isolated Python project with pinned dependencies and real tests.",
+      "author": "xdevlinuxuser",
+      "tags": [
+        "python",
+        "virtualenv",
+        "testing"
+      ],
+      "version": 1,
+      "dir": "skills/python-venv-project",
+      "files": [
+        "SKILL.md"
+      ]
+    },
+    {
+      "name": "Restore From Backup",
+      "slug": "restore-from-backup",
+      "description": "Restore a backup into a temporary location first, verify it, then swap safely.",
+      "author": "xdevlinuxuser",
+      "tags": [
+        "backup",
+        "restore",
+        "verification"
+      ],
+      "version": 1,
+      "dir": "skills/restore-from-backup",
+      "files": [
+        "SKILL.md"
+      ]
+    },
+    {
+      "name": "Rust Dependency Audit",
+      "slug": "rust-dependency-audit",
+      "description": "Inspect duplicate, outdated, or vulnerable Rust dependencies without blindly upgrading everything.",
+      "author": "xdevlinuxuser",
+      "tags": [
+        "rust",
+        "security",
+        "dependencies"
+      ],
+      "version": 1,
+      "dir": "skills/rust-dependency-audit",
+      "files": [
+        "SKILL.md"
+      ]
+    },
+    {
+      "name": "Rust Project Bootstrap",
+      "slug": "rust-project-bootstrap",
+      "description": "Create a new Rust crate with tests, formatting, clippy, and an honest verification pass.",
+      "author": "xdevlinuxuser",
+      "tags": [
+        "rust",
+        "scaffolding",
+        "testing"
+      ],
+      "version": 1,
+      "dir": "skills/rust-project-bootstrap",
+      "files": [
+        "SKILL.md"
+      ]
+    },
+    {
+      "name": "Rust Release Tag",
+      "slug": "rust-release-tag",
+      "description": "Cut a versioned Rust release, push the tag, and verify the published GitHub assets.",
+      "author": "xdevlinuxuser",
+      "tags": [
+        "rust",
+        "git",
+        "release",
+        "github"
+      ],
+      "version": 1,
+      "dir": "skills/rust-release-tag",
+      "files": [
+        "SKILL.md"
+      ]
+    },
+    {
+      "name": "Rust Test Triage",
+      "slug": "rust-test-triage",
+      "description": "Reproduce a failing Rust test, isolate the cause, and add a regression test before fixing it.",
+      "author": "xdevlinuxuser",
+      "tags": [
+        "rust",
+        "testing",
+        "debugging"
+      ],
+      "version": 1,
+      "dir": "skills/rust-test-triage",
+      "files": [
+        "SKILL.md"
+      ]
+    },
+    {
+      "name": "Safe Package Upgrade",
+      "slug": "safe-package-upgrade",
+      "description": "Upgrade system packages with a snapshot of state, dry runs, and rollback awareness.",
+      "author": "xdevlinuxuser",
+      "tags": [
+        "linux",
+        "packages",
+        "maintenance"
+      ],
+      "version": 1,
+      "dir": "skills/safe-package-upgrade",
+      "files": [
+        "SKILL.md"
+      ]
+    },
+    {
+      "name": "Secret Leak Scan",
+      "slug": "secret-leak-scan",
+      "description": "Scan a repository for likely secrets, redact the evidence, and plan rotation.",
+      "author": "xdevlinuxuser",
+      "tags": [
+        "security",
+        "secrets",
+        "git"
+      ],
+      "version": 1,
+      "dir": "skills/secret-leak-scan",
+      "files": [
+        "SKILL.md"
+      ]
+    },
+    {
+      "name": "Skill Authoring",
+      "slug": "skill-authoring",
+      "description": "Write a reusable MiniAGI skill with clear triggers, steps, verification, and failure modes.",
+      "author": "xdevlinuxuser",
+      "tags": [
+        "skills",
+        "writing",
+        "meta"
+      ],
+      "version": 1,
+      "dir": "skills/skill-authoring",
+      "files": [
+        "SKILL.md"
+      ]
+    },
+    {
+      "name": "SQLite Inspect And Repair",
+      "slug": "sqlite-inspect-repair",
+      "description": "Inspect a SQLite database, check integrity, and repair only after a verified backup.",
+      "author": "xdevlinuxuser",
+      "tags": [
+        "sqlite",
+        "database",
+        "repair"
+      ],
+      "version": 1,
+      "dir": "skills/sqlite-inspect-repair",
+      "files": [
+        "SKILL.md"
+      ]
+    },
+    {
+      "name": "systemd Service Debug",
+      "slug": "systemd-service-debug",
+      "description": "Debug a failing systemd unit from status, journal, unit file, and runtime environment.",
+      "author": "xdevlinuxuser",
+      "tags": [
+        "linux",
+        "systemd",
+        "services"
+      ],
+      "version": 1,
+      "dir": "skills/systemd-service-debug",
+      "files": [
+        "SKILL.md"
+      ]
+    },
+    {
+      "name": "Web Research Brief",
+      "slug": "web-research-brief",
+      "description": "Research a current question with primary sources, dates, and explicit uncertainty.",
+      "author": "xdevlinuxuser",
+      "tags": [
+        "research",
+        "web",
+        "writing"
+      ],
+      "version": 1,
+      "dir": "skills/web-research-brief",
+      "files": [
+        "SKILL.md"
+      ]
+    }
+  ]
+}
