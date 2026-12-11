@@ -12,7 +12,7 @@ valid `index.json` on its default branch is discovered automatically and shown a
 
 ```bash
 miniagi skills list --online        # official + thirdparty catalog
-miniagi skills download rust-release
+miniagi skills download rust-release-tag
 miniagi skills download linux-incident-triage
 ```
 
@@ -20,7 +20,7 @@ Downloads always use the network. You do not need to clone this repository.
 
 ```bash
 miniagi skills list --offline       # skills already installed locally
-miniagi skills show rust-release
+miniagi skills show rust-release-tag
 ```
 
 `skills list` without a flag is the local list, for backwards compatibility.
